@@ -1,0 +1,3 @@
+Amina: Frontend
+David: Backend
+Chika: UIUX
